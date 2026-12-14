@@ -14,3 +14,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+
+: oncoming_automobile: *Fan de los autos, carreras y simuladores
+: family: **¡ El papá más feliz del**
+: computer: Ingeniro e Sistemas
+: pencil: Experto Dynatrace
+
+### URL's a Ver
+https://www.markdownguide.org/getting-started/
+https://shields.io/badges
+https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+
+
+
