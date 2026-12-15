@@ -33,6 +33,11 @@ https://docs.github.com/es/get-started/writing-on-github/getting-started-with-wr
 
 <!--RECENT_ACTIVITY:end-->
 
+### :zap: last update
+<!--RECENT_ACTIVITY:start-->
+
+<!--RECENT_ACTIVITY:last_update-->
+
 # Tu Nombre
 ![Tu Foto](URL_DE_TU_FOTO)
 
