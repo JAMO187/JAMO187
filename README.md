@@ -60,3 +60,26 @@ Soy [Tu Nombre], un desarrollador con experiencia en [tus habilidades].
 
 ## Agradecimientos
 *Gracias por visitar mi perfil. Siento libre de contactarme.*
+
+
+https://cli.github.com/
+
+https://cli.github.com/manual/gh
+
+https://github.com/cli/cli
+
+
+https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+
+https://shields.io/badges
+
+https://www.markdownguide.org/getting-started/
+
+https://pypi.org/
+
+https://www.w3schools.com/python/python_ref_exceptions.asp
+
+https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request
+
+
+
