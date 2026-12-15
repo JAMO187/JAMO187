@@ -28,6 +28,11 @@ https://shields.io/badges
 https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
 
+### :zap: Recent Activity
+<!--RECENT_ACTIVITY:start-->
+
+<!--RECENT_ACTIVITY:end-->
+
 # Tu Nombre
 ![Tu Foto](URL_DE_TU_FOTO)
 
