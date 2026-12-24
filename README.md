@@ -30,10 +30,10 @@ https://docs.github.com/es/get-started/writing-on-github/getting-started-with-wr
 
 ### :zap: Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔱 Forked [JAMO187/kubernetes](https://github.com/JAMO187/kubernetes) from [platzi/kubernetes](https://github.com/platzi/kubernetes)<br>
-2. ⬆️ Pushed undefined commit(s) to [JAMO187/JAMO187](https://github.com/JAMO187/JAMO187)<br>
-3. 🔱 Forked [JAMO187/curso-de-docker-fundamentos](https://github.com/JAMO187/curso-de-docker-fundamentos) from [platzi/curso-de-docker-fundamentos](https://github.com/platzi/curso-de-docker-fundamentos)<br>
-4. ⬆️ Pushed undefined commit(s) to [JAMO187/JAMO187](https://github.com/JAMO187/JAMO187)<br>
+1. 🔱 Forked [JAMO187/kubernetes-the-hard-way](https://github.com/JAMO187/kubernetes-the-hard-way) from [kelseyhightower/kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way)<br>
+2. 🔱 Forked [JAMO187/kubernetes](https://github.com/JAMO187/kubernetes) from [platzi/kubernetes](https://github.com/platzi/kubernetes)<br>
+3. ⬆️ Pushed undefined commit(s) to [JAMO187/JAMO187](https://github.com/JAMO187/JAMO187)<br>
+4. 🔱 Forked [JAMO187/curso-de-docker-fundamentos](https://github.com/JAMO187/curso-de-docker-fundamentos) from [platzi/curso-de-docker-fundamentos](https://github.com/platzi/curso-de-docker-fundamentos)<br>
 5. ⬆️ Pushed undefined commit(s) to [JAMO187/JAMO187](https://github.com/JAMO187/JAMO187)<br>
 <!--RECENT_ACTIVITY:end-->
 
@@ -41,7 +41,7 @@ https://docs.github.com/es/get-started/writing-on-github/getting-started-with-wr
 <!--RECENT_ACTIVITY:start-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 24th, 2026, 5:11:01 AM
+Last Updated: Thursday, December 24th, 2026, 6:24:15 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 # Tu Nombre
